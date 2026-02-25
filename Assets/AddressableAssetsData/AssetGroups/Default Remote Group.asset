@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Remote Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Remote Group
+  m_GUID: c978eecf186ca10469b5fba408b9a58d
+  m_SerializeEntries:
+  - m_GUID: 0f5e37a6a468fdb47b4b16f5e420aa5b
+    m_Address: FlyResources
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - install-time
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fab7944ab0a58d49a1da3f5a9715086
+    m_Address: Scenes
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - install-time
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c0e6f1c7245d3e4d90e92f1086f0ac9
+    m_Address: SpriteAtlas/ui_icons.spriteatlasv2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - install-time
+    - ui_icons
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91c8476515909784cb0ed75e523c09b4
+    m_Address: SpriteAtlas/units.spriteatlasv2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - install-time
+    - items
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0080e1977f4be84fbc1e797becf8b9e
+    m_Address: SpriteAtlas/items.spriteatlasv2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - install-time
+    - items
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 437027a607e7b6846a2c81e98df1b4ab, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b21b1e6a70c9b5149b9e989297c44cc6, type: 2}

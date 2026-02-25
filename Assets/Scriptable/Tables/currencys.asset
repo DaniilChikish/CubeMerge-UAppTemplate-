@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e361d23a271e844486bf3e7b303fe07, type: 3}
+  m_Name: currencys
+  m_EditorClassIdentifier: 
+  _content:
+    _keyValues:
+    - Key: coin
+      Value:
+        _id: coin
+        issellable: 0
+        isbuyable: 0
+        type: Common
+        _rawSellPrice: 
+        _rawBuyPrice: 
+        _rawPrice: 
+    - Key: gem
+      Value:
+        _id: gem
+        issellable: 0
+        isbuyable: 0
+        type: Hard
+        _rawSellPrice: 
+        _rawBuyPrice: 
+        _rawPrice: 

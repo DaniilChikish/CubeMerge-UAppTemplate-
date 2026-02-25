@@ -1,0 +1,14 @@
+{
+    "name": "UApp.Core.RuntimeAntiCheat",
+    "rootNamespace": "UApp.Core.RuntimeAntiCheat",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

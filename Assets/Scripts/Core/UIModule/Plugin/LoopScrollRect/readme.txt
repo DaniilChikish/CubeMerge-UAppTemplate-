@@ -1,0 +1,1 @@
+grab from https://github.com/qiankanglai/LoopScrollRect

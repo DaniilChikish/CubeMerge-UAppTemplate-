@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b54ad813da18d0c419d2ba5fcbc7a438, type: 3}
+  m_Name: Client
+  m_EditorClassIdentifier: 
+  _buildTarget: 1
+  _compiler: 0
+  _buildAddBundle: 0
+  _scenes:
+  - Assets/Scenes/SceneZero.unity
+  _buildOptions: 262145
+  _defineSymbols:
+  - DOTWEEN
+  _buildAddressables: 1
+  _buildPath: Builds/com.JogoDeus.CubeMerge_Client_dev(12)_Mono2x_25_Feb.apk
+  _majorUpdate: 0
+  _incrementMajorUpdate: 0
+  _sprintNumder: 0
+  _incrementSprintNumder: 0
+  _hotfixNumber: 0
+  _incrementHotfixNumber: 0
+  _buildNumber: 12
+  _incrementBuildNember: 1
+  _bundleCode: 12
+  _incrementBundleCode: 1

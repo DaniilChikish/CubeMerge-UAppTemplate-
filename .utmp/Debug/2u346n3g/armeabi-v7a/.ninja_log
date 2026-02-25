@@ -1,0 +1,23 @@
+# ninja log v5
+38	11720	7935956705077625	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	603a6ae4e1e53484
+53	12434	7935956712657723	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	1489ef4502b3c5c8
+2	11844	7935956705243021	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	6786b3b70b6956af
+27	11867	7935956706379296	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ccfc83311dd964ef
+17	11921	7935956707393056	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	6f4ef312fdf3fbbb
+156	11872	7935956706399254	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	173eb22812415040
+10	12144	7935956709645221	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	378a13e09052cbf0
+11739	12630	7935956714708562	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	75e7e3fc8c010482
+12444	12881	7935956716953212	D:/_Repository/CubeMerge3D/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/2u346n3g/obj/armeabi-v7a/libgame.so	20ea6dba4b0b690f
+45	12155	7935956709754925	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	29184e94338a02af
+12630	12861	7935956716953212	D:/_Repository/CubeMerge3D/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/2u346n3g/obj/armeabi-v7a/libswappywrapper.so	bf6b818710b4c047
+266	14743	7937435384261333	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	6786b3b70b6956af
+280	14783	7937435384580261	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	173eb22812415040
+273	14787	7937435384430667	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	603a6ae4e1e53484
+242	14789	7937435384261333	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ccfc83311dd964ef
+8	14792	7937435384630129	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	6f4ef312fdf3fbbb
+449	14795	7937435385179006	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	1489ef4502b3c5c8
+319	14889	7937435386286256	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	29184e94338a02af
+211	14916	7937435386557256	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	378a13e09052cbf0
+14744	15247	7937435390048002	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	75e7e3fc8c010482
+14917	17053	7937435407648458	D:/_Repository/CubeMerge3D/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/2u346n3g/obj/armeabi-v7a/libgame.so	20ea6dba4b0b690f
+15247	17054	7937435407648458	D:/_Repository/CubeMerge3D/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/Debug/2u346n3g/obj/armeabi-v7a/libswappywrapper.so	bf6b818710b4c047

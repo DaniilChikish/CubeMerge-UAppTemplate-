@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_GUID: 09ee92b4b6168eb48a13ff75c49e5c98
+  m_SerializeEntries:
+  - m_GUID: 1ce0e63bb096301428a244b9747c69fd
+    m_Address: Assets/AddressableAssets/BuiltInGroup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - built-in
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e4d35ea5c3a936468fa4b7023108e0b
+    m_Address: GameData
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - install-time
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a08fe16ab0bf4a346bdf9935c6c82007
+    m_Address: Prefabs
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - built-in
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c07cc9cb80873ed45b43a3eb7150c976
+    m_Address: Assets/AddressableAssets/BuiltInGroup/Materials
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - built-in
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce4c8de793b35734c822e5e7b2e0b409
+    m_Address: Windows
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - built-in
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 437027a607e7b6846a2c81e98df1b4ab, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 7a120faeda4cae74b8561d74434fd511, type: 2}
+    - {fileID: 11400000, guid: 56a156cd03e086643b65661e4f29212b, type: 2}

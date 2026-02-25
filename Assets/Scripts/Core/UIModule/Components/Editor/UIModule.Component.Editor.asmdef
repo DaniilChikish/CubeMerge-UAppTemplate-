@@ -1,0 +1,18 @@
+{
+    "name": "UApp.Core.UI.Component.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:7042ffa2d4b42514e80f25bb3790b55b"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

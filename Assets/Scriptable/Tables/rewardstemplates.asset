@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6adab39e8195e174fba13db694cac84a, type: 3}
+  m_Name: rewardstemplates
+  m_EditorClassIdentifier: 
+  _content:
+  - Id: offer_soft_pack_1
+    _rawMainItems: 1000:coin
+    _rawRandomItems: 
+    DefaultScaleFactor: 1
+    _rawItemsScaleFactor: 
+    ScaleLevelFrequency: 1
+    _rawElementsDropRate: 
+    _rawStuffTemplates: 
+  - Id: offer_soft_pack_2
+    _rawMainItems: 10000:coin
+    _rawRandomItems: 
+    DefaultScaleFactor: 1
+    _rawItemsScaleFactor: 
+    ScaleLevelFrequency: 1
+    _rawElementsDropRate: 
+    _rawStuffTemplates: 
+  - Id: offer_hard_pack_1
+    _rawMainItems: 100:gem
+    _rawRandomItems: 
+    DefaultScaleFactor: 1
+    _rawItemsScaleFactor: 
+    ScaleLevelFrequency: 1
+    _rawElementsDropRate: 
+    _rawStuffTemplates: 
+  - Id: offer_hard_pack_2
+    _rawMainItems: 250:gem
+    _rawRandomItems: 
+    DefaultScaleFactor: 1
+    _rawItemsScaleFactor: 
+    ScaleLevelFrequency: 1
+    _rawElementsDropRate: 
+    _rawStuffTemplates: 

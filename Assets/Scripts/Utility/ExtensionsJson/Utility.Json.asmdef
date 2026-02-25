@@ -1,0 +1,16 @@
+{
+    "name": "JsonExtension",
+    "rootNamespace": "Utility.Json",
+    "references": [
+        "GUID:d814f8c2dbf0e0f419b884f9dfabecfc"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

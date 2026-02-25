@@ -1,0 +1,18 @@
+{
+    "name": "LoopsScrollRect.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:913245b9608c0e443a3771c7fd8094ec"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

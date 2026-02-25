@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Scripts/Client/MainClient/UI/Windows/ShopWindow.meta
+guid: e7c65d6e1a74c27479b338b5b2825c57
+folderAsset: yes
+========
+guid: 58a86b0b376564c06bf8ce29e1dbfb04
+>>>>>>>> develop:Assets/AppsFlyer/Mac/AppsFlyerBundle.bundle/Contents/Info.plist.meta
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

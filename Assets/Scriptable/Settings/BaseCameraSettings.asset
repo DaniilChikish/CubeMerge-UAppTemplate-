@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a83bcd431f35db4ca1e348e6b0fbfc9, type: 3}
+  m_Name: BaseCameraSettings
+  m_EditorClassIdentifier: 
+  _id: BaseCamera
+  _useTargetLayer: 0
+  _targetLayer: 0
+  _defaultCameraSize: 4.2
+  _maxCameraSize: 6.2
+  _maxElasticCameraSize: 8
+  _minCameraSize: 3.2
+  _minElasticCameraSize: 3
+  _isIntertiaMoveAvailable: 1
+  _zoomLerpMultiplier: 9
+  _timeToSetZoom: 1
+  _borderDistance: 0.33
+  _moveSpeed: 15
+  _maxTimeToMoveToPosition: 2
+  _maxTimeMoveToPositionDistance: 15
+  _moveByInertiaDeceleration: 18
+  _maxMoveSpeed: 40
+  _offsetMoveCameraOutBorderLeftX: 0
+  _offsetMoveCameraOutBorderRightX: 0
+  _offsetMoveCameraOutBorderUpY: 0
+  _offsetMoveCameraOutBorderDownY: 0
+  _cameraMarginLeft: 0
+  _cameraMarginRight: 0
+  _cameraMarginUp: 0
+  _cameraMarginDown: 0
+  _speedUpTime: 0.5
+  _maxSpeed: 30
